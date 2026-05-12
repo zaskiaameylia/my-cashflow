@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "344438239601",
+    "project_id": "mycashflow-1",
+    "storage_bucket": "mycashflow-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344438239601:android:61249e84820f3d9e7606d0",
+        "android_client_info": {
+          "package_name": "com.example.my_cashflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAg7hl-QbzlX7ycWV-AATe3xycu7NeFo6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
